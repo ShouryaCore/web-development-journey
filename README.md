@@ -41,12 +41,12 @@ This repository serves as a record of my learning, technical notes, coding pract
 - Learn new concepts regularly.
 - Maintain organized technical notes.
 - Practice concepts through coding.
-- Work on small projects.
+- Work on small and useful projects
 - Track progress and improve consistently.
 
 ## 🌱 Current Focus
 
-Currently focusing on building a strong foundation in HTML and understanding the fundamentals of web development.
+Currently focusing on building a strong foundation in HTML, CSS and understanding the fundamentals of web development.
 
 More concepts, coding exercises and projects will be added as I progress.
 

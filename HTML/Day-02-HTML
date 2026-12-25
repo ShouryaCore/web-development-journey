@@ -1,0 +1,151 @@
+# HTML Learning – Day 2
+
+## Topics Covered
+1. HTML Page Layout
+2. Semantic HTML Elements
+3. Anchor Tags and Links
+4. Relative Links
+5. DIV Tag
+6. HTML Tables
+7. Embedding Videos in HTML
+
+---
+
+## 1. HTML Page Layout
+
+HTML page layout refers to how different parts of a webpage are organized. A webpage can be divided into different sections to make its structure clear and understandable.
+
+Common layout elements:
+
+- `<header>` – Defines the introductory section of a webpage. It usually contains a title, logo or navigation.
+- `<nav>` – Contains navigation links used to move between different pages.
+- `<main>` – Represents the main content of the webpage.
+- `<footer>` – Defines the bottom section of a webpage. It may contain copyright information or contact details.
+
+## 2. Semantic HTML Elements
+
+Semantic elements clearly describe the purpose of their content. They make HTML code easier to understand and maintain.
+
+Important semantic elements:
+
+- `<section>` – Groups related content under a common topic.
+- `<article>` – Represents independent content such as a blog post or news article.
+- `<aside>` – Contains additional information related to the main content.
+- `<header>` – Represents introductory content.
+- `<footer>` – Represents closing information.
+
+**Importance of Semantic HTML:**
+- Improves code readability.
+- Helps search engines understand webpage content.
+- Makes webpages more accessible.
+- Provides better organization of HTML documents.
+
+## 3. Anchor Tags and Links
+
+The anchor tag `<a>` is used to create hyperlinks in HTML. Hyperlinks allow users to navigate from one webpage to another.
+
+**Syntax:**
+
+`<a href="URL">Link Text</a>`
+
+Important attributes:
+
+- `href` – Specifies the destination of the link.
+- `target="_blank"` – Opens the linked webpage in a new tab or window.
+
+Example:
+
+`<a href="https://www.google.com">Google</a>`
+
+## 4. Relative Links
+
+Relative links are used to connect webpages or files within the same project.
+
+Unlike absolute URLs, relative links do not require the complete website address. They use the location of the current file to identify the destination.
+
+Example:
+
+`<a href="about.html">About Us</a>`
+
+If a webpage is inside another folder, its folder path must also be specified.
+
+Example:
+
+`<a href="pages/contact.html">Contact</a>`
+
+**Advantages:**
+- Makes project navigation easier.
+- Useful when working with multiple HTML pages.
+- Allows links to work within a website without specifying its complete domain name.
+
+## 5. DIV Tag
+
+The `<div>` tag is a generic block-level container in HTML. It is used to group multiple HTML elements together.
+
+It does not have any specific semantic meaning.
+
+**Uses of DIV:**
+- Groups related HTML elements.
+- Helps organize webpage content.
+- Makes styling multiple elements easier using CSS.
+- Helps create webpage layouts.
+
+The DIV tag is commonly used when no specific semantic element describes the content appropriately.
+
+## 6. HTML Tables
+
+HTML tables are used to display information in rows and columns. They are useful for presenting structured data such as student records, marks and other tabular information.
+
+Important table tags:
+
+- `<table>` – Creates a table.
+- `<tr>` – Defines a table row.
+- `<th>` – Defines a table heading cell.
+- `<td>` – Defines a normal data cell.
+- `<caption>` – Provides a title or description for the table.
+- `<thead>` – Groups the heading section of a table.
+- `<tbody>` – Groups the main data section of a table.
+
+**Important Attributes:**
+
+- `rowspan` – Allows a cell to occupy multiple rows.
+- `colspan` – Allows a cell to occupy multiple columns.
+
+Tables help present information in a structured and organized format.
+
+## 7. Embedding Videos in HTML
+
+HTML provides the `<video>` element to embed video files directly into a webpage.
+
+The `<source>` element is used to specify the video file and its format.
+
+**Important Video Attributes:**
+
+- `src` – Specifies the video file location.
+- `controls` – Displays video controls such as play, pause and volume.
+- `width` – Specifies the width of the video.
+- `autoplay` – Requests automatic video playback.
+- `loop` – Repeats the video after it finishes.
+- `preload` – Specifies how the browser should load video data before playback.
+
+The `controls` attribute allows users to control video playback directly from the webpage.
+
+Note: Modern browsers may restrict autoplay, especially for videos containing sound.
+
+---
+
+## Key Takeaways
+
+After Day 2, I learned:
+
+1. How HTML webpages are divided into different layout sections.
+2. The purpose and importance of semantic HTML elements.
+3. How anchor tags are used to create hyperlinks.
+4. The difference between absolute and relative links.
+5. How the DIV tag groups HTML elements.
+6. How tables organize information into rows and columns.
+7. How videos can be embedded using HTML.
+
+**Learning Focus:** Understanding HTML page structure, semantic elements and different methods of displaying and organizing content.
+
+**Progress:** Day 2 Completed – Theory Learning.
